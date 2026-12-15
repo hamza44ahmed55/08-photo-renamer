@@ -2,6 +2,9 @@
 
 Project 8 of 100. The idea: **command line arguments**.
 
+Live page: https://hamza44ahmed55.github.io/08-photo-renamer/ (the same plan in the
+browser, in Arabic and English, for a phone).
+
 A phone saves every photo as `IMG_1234`. After a year there are nine hundred files with names that
 say nothing, and the only thing that would make them findable, the day they were taken, is sitting
 inside the file where nobody looks.
