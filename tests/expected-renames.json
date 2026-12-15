@@ -1,0 +1,67 @@
+{
+ "template": "{date}_{time}{place}{seq}{ext}",
+ "mtime": 1772000000000,
+ "items": [
+  {
+   "name": "IMG_0001.jpg",
+   "bytes": "/9j/4QBURXhpZgAASUkqAAgAAAACABIBAwABAAAAAQAAAGmHBAABAAAAJgAAAAAAAAABAAOQAgAUAAAAOAAAAAAAAAAyMDI2OjAzOjE0IDE1OjMwOjEyAP/Z"
+  },
+  {
+   "name": "IMG_0002.jpg",
+   "bytes": "/9j/4QDGRXhpZgAASUkqAAgAAAADABIBAwABAAAAAQAAAGmHBAABAAAAMgAAACWIBAABAAAAWAAAAAAAAAABAAOQAgAUAAAARAAAAAAAAAAyMDI2OjAzOjE0IDA5OjA1OjAwAAQAAQACAAIAAABOAAAAAgAFAAMAAACOAAAAAwACAAIAAABFAAAABAAFAAMAAACmAAAAAAAAAICpAwAQJwAAUMMAABAnAACAqQMAECcAAADiBAAQJwAAUBYIABAnAADAJwkAECcAAP/Z"
+  },
+  {
+   "name": "IMG_0003.jpg",
+   "bytes": "/9j/4QBURXhpZgAASUkqAAgAAAACABIBAwABAAAAAQAAAGmHBAABAAAAJgAAAAAAAAABAAOQAgAUAAAAOAAAAAAAAAAyMDI2OjAzOjE0IDA5OjA1OjAwAP/Z"
+  },
+  {
+   "name": "2026-01-02_030405.jpg",
+   "bytes": "/9j/4QBURXhpZgAASUkqAAgAAAACABIBAwABAAAAAQAAAGmHBAABAAAAJgAAAAAAAAABAAOQAgAUAAAAOAAAAAAAAAAyMDI2OjAxOjAyIDAzOjA0OjA1AP/Z"
+  },
+  {
+   "name": "broken.jpg",
+   "bytes": "/9j/4QAmRXhpZgAASUkqAAgAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAA/9k="
+  },
+  {
+   "name": "shot.png",
+   "bytes": "iVBORw0KGgoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+  }
+ ],
+ "entries": [
+  {
+   "from": "broken.jpg",
+   "to": "2026-02-25_081320.jpg",
+   "source": "file time",
+   "note": "EXIF unreadable: a directory ends past the end of the block"
+  },
+  {
+   "from": "shot.png",
+   "to": "2026-02-25_081320.png",
+   "source": "file time",
+   "note": "no EXIF in a png file"
+  },
+  {
+   "from": "IMG_0002.jpg",
+   "to": "2026-03-14_090500_24.09N_32.90E.jpg",
+   "source": "exif",
+   "note": ""
+  },
+  {
+   "from": "IMG_0003.jpg",
+   "to": "2026-03-14_090500.jpg",
+   "source": "exif",
+   "note": ""
+  },
+  {
+   "from": "IMG_0001.jpg",
+   "to": "2026-03-14_153012.jpg",
+   "source": "exif",
+   "note": ""
+  }
+ ],
+ "unchanged": [
+  "2026-01-02_030405.jpg"
+ ],
+ "skipped": [],
+ "problems": []
+}
